@@ -2,15 +2,15 @@
 <classpath>
 	<classpathentry kind="src" output="target/test-classes" path="src/test/java">
 		<attributes>
+			<attribute name="test" value="true"/>
 			<attribute name="optional" value="true"/>
 			<attribute name="maven.pomderived" value="true"/>
-			<attribute name="test" value="true"/>
 		</attributes>
 	</classpathentry>
 	<classpathentry excluding="**" kind="src" output="target/test-classes" path="src/test/resources">
 		<attributes>
-			<attribute name="maven.pomderived" value="true"/>
 			<attribute name="test" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
 			<attribute name="optional" value="true"/>
 		</attributes>
 	</classpathentry>
@@ -36,34 +36,5 @@
 			<attribute name="optional" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="lib" path="C:/Users/avina/.m2/repository/io/rest-assured/rest-assured/3.0.2/rest-assured-3.0.2.jar" sourcepath="C:/Users/avina/.m2/repository/io/rest-assured/rest-assured/3.0.2/rest-assured-3.0.2-sources.jar">
-		<attributes>
-			<attribute name="maven.pomderived" value="true"/>
-			<attribute name="test" value="true"/>
-			<attribute name="maven.groupId" value="io.rest-assured"/>
-			<attribute name="maven.artifactId" value="rest-assured"/>
-			<attribute name="maven.version" value="3.0.2"/>
-			<attribute name="maven.scope" value="test"/>
-		</attributes>
-	</classpathentry>
-	<classpathentry kind="lib" path="C:/Users/avina/.m2/repository/io/rest-assured/json-path/3.0.2/json-path-3.0.2.jar" sourcepath="C:/Users/avina/.m2/repository/io/rest-assured/json-path/3.0.2/json-path-3.0.2-sources.jar">
-		<attributes>
-			<attribute name="maven.pomderived" value="true"/>
-			<attribute name="maven.groupId" value="io.rest-assured"/>
-			<attribute name="maven.artifactId" value="json-path"/>
-			<attribute name="maven.version" value="3.0.2"/>
-			<attribute name="maven.scope" value="compile"/>
-		</attributes>
-	</classpathentry>
-	<classpathentry kind="lib" path="C:/Users/avina/.m2/repository/io/rest-assured/xml-path/3.0.2/xml-path-3.0.2.jar" sourcepath="C:/Users/avina/.m2/repository/io/rest-assured/xml-path/3.0.2/xml-path-3.0.2-sources.jar">
-		<attributes>
-			<attribute name="maven.pomderived" value="true"/>
-			<attribute name="maven.groupId" value="io.rest-assured"/>
-			<attribute name="maven.artifactId" value="xml-path"/>
-			<attribute name="maven.version" value="3.0.2"/>
-			<attribute name="maven.scope" value="compile"/>
-		</attributes>
-	</classpathentry>
-	<classpathentry kind="src" path="/RestAssuredExcelProject2"/>
 	<classpathentry kind="output" path="target/classes"/>
 </classpath>

@@ -14,7 +14,7 @@ import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
 public class Datadriven3 {
 	
-	@SuppressWarnings("deprecation")
+	
 	public ArrayList<String> getData(String testcaseName,String sheetName) throws IOException
 	{
 		//fileInputStream argument
@@ -50,7 +50,68 @@ public class Datadriven3 {
 					System.out.println(coloumn);
 					
 					////once coloumn is identified then scan entire testcase coloum to identify purcjhase testcase row
-					while(rows.hasNext())
+					
+					while (rows.hasNext()) {
+
+					    Row r = rows.next();
+
+
+
+					    Cell testCell = r.getCell(coloumn);
+
+					    if (testCell == null) continue;
+
+
+
+					    String cellValue = "";
+
+
+
+					    if (testCell.getCellType() == CellType.STRING) {
+
+					        cellValue = testCell.getStringCellValue();
+
+					    } else {
+
+					        cellValue = NumberToTextConverter.toText(testCell.getNumericCellValue());
+
+					    }
+
+
+
+					    if (cellValue.equalsIgnoreCase(testcaseName)) {
+
+
+
+					        Iterator<Cell> cv = r.cellIterator();
+
+
+
+					        while (cv.hasNext()) {
+
+					            Cell c = cv.next();
+
+
+
+					            if (c.getCellType() == CellType.STRING) {
+
+					                a.add(c.getStringCellValue());
+
+					            } else {
+
+					                a.add(NumberToTextConverter.toText(c.getNumericCellValue()));
+
+					            }
+
+					        }
+
+					    }
+
+					}
+					
+								
+					
+					/*while(rows.hasNext())
 					{
 						
 						Row r=rows.next();
@@ -78,7 +139,7 @@ public class Datadriven3 {
 						}
 						
 					
-					}
+					}*/
 
 						}
 					}
