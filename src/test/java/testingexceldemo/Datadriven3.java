@@ -109,38 +109,6 @@ public class Datadriven3 {
 
 					}
 					
-								
-					
-					/*while(rows.hasNext())
-					{
-						
-						Row r=rows.next();
-						
-						if(r.getCell(coloumn).getStringCellValue().equalsIgnoreCase(testcaseName))
-						{
-							
-							////after you grab purchase testcase row = pull all the data of that row and feed into test
-							
-							Iterator<Cell>  cv=r.cellIterator();
-							while(cv.hasNext())
-							{
-							Cell c=	cv.next();
-							if(c.getCellTypeEnum()==CellType.STRING)
-							{
-								
-							a.add(c.getStringCellValue());
-							}
-							else{
-								
-								a.add(NumberToTextConverter.toText(c.getNumericCellValue()));
-							
-							}
-							}
-						}
-						
-					
-					}*/
-
 						}
 					}
 				}
